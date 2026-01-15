@@ -29,7 +29,7 @@ export default {
 				class="flex flex-col justify-center items-center mb-12 sm:mb-20"
 			>
 				<p
-					class="font-general-semibold text-3xl sm:text-4xl font-semibold text-primary-dark dark:text-primary-light mb-5"
+					class="font-general-semibold text-3xl sm:text-4xl font-bold text-primary-dark dark:text-primary-light mb-8"
 				>
 					Follow me
 				</p>
@@ -39,11 +39,11 @@ export default {
 						:key="social.id"
 						:href="social.url"
 						target="__blank"
-						class="text-gray-400 hover:text-indigo-500 dark:hover:text-indigo-400 cursor-pointer rounded-lg bg-gray-50 dark:bg-ternary-dark hover:bg-gray-100 shadow-sm p-4 duration-500"
+						class="text-gray-400 hover:text-indigo-500 dark:hover:text-indigo-400 cursor-pointer rounded-xl bg-gray-50 dark:bg-ternary-dark hover:bg-gray-100 shadow-sm p-4 transition-all duration-300 hover:shadow-md hover:-translate-y-1"
 					>
 						<i
 							:data-feather="social.icon"
-							class="w-5 sm:w-8 h-5 sm:h-8"
+							class="w-6 sm:w-8 h-6 sm:h-8"
 						></i>
 					</a>
 				</ul>

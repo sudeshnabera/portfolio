@@ -17,17 +17,17 @@ module.exports = {
 				'secondary-light': '#FFFFFF',
 				'ternary-light': '#f6f7f8',
 
-				'primary-dark': '#0D2438',
-				'secondary-dark': '#102D44',
-				'ternary-dark': '#1E3851',
+				'primary-dark': '#0F172A',
+				'secondary-dark': '#1E293B',
+				'ternary-dark': '#334155',
 			},
 			container: {
 				padding: {
 					DEFAULT: '1rem',
 					sm: '2rem',
-					lg: '5rem',
-					xl: '6rem',
-					'2xl': '8rem',
+					lg: '4rem',
+					xl: '5rem',
+					'2xl': '6rem',
 				},
 			},
 		},

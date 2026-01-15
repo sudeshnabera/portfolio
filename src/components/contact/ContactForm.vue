@@ -9,10 +9,10 @@ export default { components: { Button, FormInput, FormTextarea } };
 <template>
 	<div class="w-full md:w-1/2">
 		<div
-			class="leading-loose max-w-xl m-4 p-7 bg-secondary-light dark:bg-secondary-dark rounded-xl shadow-xl text-left"
+			class="leading-loose max-w-xl m-4 p-7 bg-secondary-light dark:bg-secondary-dark rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 text-left border border-slate-100 dark:border-slate-800"
 		>
 			<p
-				class="font-general-medium text-primary-dark dark:text-primary-light text-2xl mb-8"
+				class="font-general-semibold text-primary-dark dark:text-primary-light text-2xl mb-8 font-bold"
 			>
 				Contact Form
 			</p>

@@ -38,18 +38,18 @@ export default {
 						class="modal-wrapper flex items-center z-30"
 					>
 						<div
-							class="modal max-w-md mx-5 md:max-w-xl bg-secondary-light dark:bg-primary-dark max-h-screen shadow-lg flex-row rounded-lg relative"
+							class="modal max-w-md mx-5 md:max-w-xl bg-secondary-light dark:bg-primary-dark max-h-screen shadow-2xl flex-row rounded-2xl relative border border-slate-100 dark:border-slate-800"
 						>
 							<div
 								class="modal-header flex justify-between gap-10 p-5 border-b border-ternary-light dark:border-ternary-dark"
 							>
 								<h5
-									class="text-primary-dark dark:text-primary-light text-xl"
+									class="text-primary-dark dark:text-primary-light text-xl font-bold"
 								>
 									What project are you looking for?
 								</h5>
 								<button
-									class="px-4 text-primary-dark dark:text-primary-light"
+									class="px-4 text-primary-dark dark:text-primary-light hover:text-red-500 transition-colors"
 									@click="showModal()"
 								>
 									<i data-feather="x"></i>
@@ -70,12 +70,12 @@ export default {
 
 									<div class="mt-6 mb-4">
 										<label
-											class="block mb-2 text-lg text-primary-dark dark:text-primary-light"
+											class="block mb-2 text-lg text-primary-dark dark:text-primary-light font-medium"
 											for="project"
 											>Project Type</label
 										>
 										<select
-											class="w-full px-5 py-3 border-1 border-gray-200 dark:border-secondary-dark rounded-md text-md bg-secondary-light dark:bg-ternary-dark text-primary-dark dark:text-ternary-light"
+											class="w-full px-5 py-3 border border-gray-200 dark:border-secondary-dark rounded-xl text-md bg-secondary-light dark:bg-ternary-dark text-primary-dark dark:text-ternary-light shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all duration-300"
 											id="project"
 											name="project"
 											type="text"
@@ -100,7 +100,7 @@ export default {
 									<div class="mt-7 pb-4 sm:pb-1">
 										<Button
 											title="Send Request"
-											class="px-4 sm:px-6 py-2 sm:py-2.5 text-white bg-indigo-500 hover:bg-indigo-600 rounded-md focus:ring-1 focus:ring-indigo-900 duration-500"
+											class="px-4 sm:px-6 py-2 sm:py-2.5 text-white bg-indigo-500 hover:bg-indigo-600 rounded-xl focus:ring-1 focus:ring-indigo-900 duration-500 font-medium"
 											type="submit"
 											aria-label="Submit Request"
 										/>
@@ -112,7 +112,7 @@ export default {
 							>
 								<Button
 									title="Close"
-									class="px-4 sm:px-6 py-2 bg-gray-600 text-primary-light hover:bg-ternary-dark dark:bg-gray-200 dark:text-secondary-dark dark:hover:bg-primary-light rounded-md focus:ring-1 focus:ring-indigo-900 duration-500"
+									class="px-4 sm:px-6 py-2 bg-gray-600 text-primary-light hover:bg-ternary-dark dark:bg-gray-200 dark:text-secondary-dark dark:hover:bg-primary-light rounded-xl focus:ring-1 focus:ring-indigo-900 duration-500 font-medium"
 									@click="showModal()"
 									aria-label="Close Modal"
 								/>

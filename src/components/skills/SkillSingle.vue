@@ -6,19 +6,17 @@ export default {
 
 <template>
   <div
-    class="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark"
+    class="rounded-xl shadow-md hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark transition-all duration-300 hover:-translate-y-2 border border-slate-100 dark:border-slate-800"
   >
-    <div class="text-center px-4 py-6">
-      <i :class="skill.icon" class="text-6xl mb-4 inline-block"></i>
+    <div class="text-center px-4 py-8">
+      <div class="mb-4 text-indigo-500 dark:text-indigo-400 transform transition-transform duration-300 hover:scale-110">
+        <i :class="skill.icon" class="text-5xl inline-block"></i>
+      </div>
       <p
-        class="font-general-semibold text-xl text-ternary-dark dark:text-ternary-light font-semibold mb-2"
+        class="font-general-semibold text-xl text-ternary-dark dark:text-ternary-light font-bold"
       >
         {{ skill.name }}
       </p>
-      <!-- <span
-        class="font-general-medium text-lg text-ternary-dark dark:text-ternary-light"
-        >{{ skill.category }}</span
-      > -->
     </div>
   </div>
 </template>

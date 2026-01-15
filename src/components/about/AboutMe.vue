@@ -6,13 +6,9 @@ export default {
 				{
 					id: 1,
 					bio:
-						'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil vel illum asperiores dignissimos cumque quibusdam et fugiat voluptatem nobis suscipit explicabo, eaque consequatur nesciunt, fugit eligendi corporis laudantium adipisci soluta? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt totam dolorum, ducimus obcaecati, voluptas facilis molestias nobis ut quam natus similique inventore excepturi optio ipsa deleniti fugit illo. Unde, amet! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsum illo necessitatibus perspiciatis! Aperiam perferendis labore temporibus, eos culpa corporis recusandae quas, fuga voluptatibus nesciunt odit libero tenetur neque consequatur ea.',
+						"Enthusiastic and driven software developer with a strong foundation in computer science and hands-on experience in building full-stack web applications. Passionate about leveraging modern technologies—such as JavaScript, Vue.js, React.js, Node.js, PostgreSQL, and Odoo—to create impactful digital solutions. Eager to continuously expand my technical skill set and embrace new challenges, I thrive in collaborative environments where learning and innovation are valued. Committed to delivering high-quality, user-focused products while actively pursuing opportunities for professional growth and knowledge enhancement.",
 				},
-				{
-					id: 2,
-					bio:
-						'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil vel illum asperiores dignissimos cumque quibusdam et fugiat voluptatem nobis suscipit explicabo, eaque consequatur nesciunt, fugit eligendi corporis laudantium adipisci soluta?',
-				},
+				
 			],
 		};
 	},
@@ -24,7 +20,7 @@ export default {
 		<!-- About profile image -->
 		<div class="w-full sm:w-1/4 mb-7 sm:mb-0">
 			<img
-				src="@/assets/images/profile.jpeg"
+				src="@/assets/images/sudeshna.jpg"
 				class="rounded-xl w-96"
 				alt=""
 			/>

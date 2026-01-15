@@ -75,26 +75,26 @@ export default {
 </script>
 
 <template>
-	<nav id="nav" class="sm:container sm:mx-auto">
+	<nav id="nav" class="w-full sticky top-0 z-50 bg-primary-light/90 dark:bg-primary-dark/90 backdrop-blur-md transition-colors duration-500 border-b border-slate-200 dark:border-slate-800">
 		<!-- Header start -->
 		<div
-			class="z-10 max-w-screen-lg xl:max-w-screen-xl block sm:flex sm:justify-between sm:items-center my-6"
+			class="sm:container sm:mx-auto z-10 block sm:flex sm:justify-between sm:items-center py-4 px-4 sm:px-0"
 		>
 			<!-- Header menu links and small screen hamburger menu -->
-			<div class="flex justify-between items-center px-4 sm:px-0">
+			<div class="flex justify-between items-center px-0">
 				<!-- Header logos -->
 				<div>
 					<router-link to="/"
 						><img
 							v-if="theme === 'light'"
-							src="@/assets/images/logo-dark.svg"
-							class="w-36"
+							src="@/assets/images/logo-sudeshna-dark.svg"
+							class="w-32"
 							alt="Dark Logo"
 						/>
 						<img
 							v-else
-							src="@/assets/images/logo-light.svg"
-							class="w-36"
+							src="@/assets/images/logo-sudeshna-light.svg"
+							class="w-32"
 							alt="Light Logo"
 						/>
 					</router-link>
@@ -104,11 +104,11 @@ export default {
 				<theme-switcher
 					:theme="theme"
 					@themeChanged="updateTheme"
-					class="block sm:hidden bg-ternary-light dark:bg-ternary-dark hover:bg-hover-light dark:hover:bg-hover-dark hover:shadow-sm px-2.5 py-2 rounded-lg"
+					class="block sm:hidden bg-ternary-light dark:bg-ternary-dark hover:bg-hover-light dark:hover:bg-hover-dark hover:shadow-sm px-2.5 py-2 rounded-lg ml-4"
 				/>
 
 				<!-- Small screen hamburger menu -->
-				<div class="sm:hidden">
+				<div class="sm:hidden ml-4">
 					<button
 						@click="isOpen = !isOpen"
 						type="button"
@@ -125,11 +125,13 @@ export default {
 								fill-rule="evenodd"
 								d="M18.278 16.864a1 1 0 0 1-1.414 1.414l-4.829-4.828-4.828 4.828a1 1 0 0 1-1.414-1.414l4.828-4.829-4.828-4.828a1 1 0 0 1 1.414-1.414l4.829 4.828 4.828-4.828a1 1 0 1 1 1.414 1.414l-4.828 4.829 4.828 4.828z"
 								clip-rule="evenodd"
+								class="transform origin-center transition duration-200 ease-out"
 							></path>
 							<path
 								v-if="!isOpen"
 								fill-rule="evenodd"
 								d="M4 5h16a1 1 0 0 1 0 2H4a1 1 0 1 1 0-2zm0 6h16a1 1 0 0 1 0 2H4a1 1 0 0 1 0-2zm0 6h16a1 1 0 0 1 0 2H4a1 1 0 0 1 0-2z"
+								class="transform origin-center transition duration-200 ease-out"
 							></path>
 						</svg>
 					</button>
@@ -157,7 +159,7 @@ export default {
 				<theme-switcher
 					:theme="theme"
 					@themeChanged="updateTheme"
-					class="ml-8 bg-primary-light dark:bg-ternary-dark px-3 py-2 shadow-sm rounded-xl cursor-pointer"
+					class="ml-8 bg-primary-light dark:bg-ternary-dark px-3 py-2 shadow-sm rounded-xl cursor-pointer transition-all duration-300 hover:shadow-md"
 				/>
 			</div>
 		</div>

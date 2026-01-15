@@ -52,18 +52,11 @@ export default {
   <!-- Projects grid -->
   <section class="pt-10 sm:pt-14">
     <!-- Projects grid title -->
-    <div class="text-center">
-      <!-- <p
-				class="font-general-semibold text-2xl sm:text-5xl font-semibold mb-2 text-ternary-dark dark:text-ternary-light"
-			>
-				{{ projectsHeading }}
-			</p> -->
-      <h2 class="text-4xl font-bold text-center text-white mb-12 relative">
+    <div class="text-center mb-12">
+      <h2 class="font-general-semibold text-3xl md:text-4xl font-bold text-center text-ternary-dark dark:text-primary-light mb-4">
         {{ projectsHeading }}
-        <span
-          class="block w-20 h-1 bg-blue-500 mx-auto mt-4 rounded-full"
-        ></span>
       </h2>
+      <div class="w-24 h-1.5 bg-gradient-to-r from-indigo-500 to-purple-600 mx-auto rounded-full"></div>
     </div>
 
     <!-- Filter and search projects -->

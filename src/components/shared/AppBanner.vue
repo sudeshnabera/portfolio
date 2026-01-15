@@ -26,23 +26,24 @@ export default {
 	<section
 		class="flex flex-col sm:justify-between items-center sm:flex-row mt-12 sm:mt-10"
 	>
+
 		<!-- Banner left contents -->
 		<div class="w-full md:w-1/3 text-left">
 			<h1
-				class="font-general-semibold text-3xl md:text-3xl xl:text-4xl text-center sm:text-left text-ternary-dark dark:text-primary-light uppercase"
+				class="font-general-semibold text-3xl md:text-3xl xl:text-4xl text-center sm:text-left text-ternary-dark dark:text-primary-light uppercase tracking-wide leading-tight"
 			>
-				Hi, I am Sudeshna
+				Hi, I am <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 to-purple-600 block sm:inline">Sudeshna</span>
 			</h1>
 			<p
-				class="font-general-medium mt-2 text-lg sm:text-xl  xl:text-2xl text-center sm:text-left leading-none text-gray-400"
+				class="font-general-medium mt-4 text-lg sm:text-x xl:text-2xl text-center sm:text-left leading-none text-gray-500 dark:text-gray-200"
 			>
-				A Junior Software Developer 
+				A Software Developer
 			</p>
 			<div class="flex justify-center sm:block">
 				<a
 					download="Sudeshna-Resume.pdf"
 					href="src\assets\sudeshna_bera.pdf"
-					class="flex justify-center items-center w-36 sm:w-48 mt-12 mb-6 sm:mb-0 text-lg border border-indigo-200 dark:border-ternary-dark py-2.5 sm:py-3 shadow-lg rounded-lg bg-indigo-50 focus:ring-1 focus:ring-indigo-900 hover:bg-indigo-500 text-gray-500 hover:text-white duration-500"
+					class="flex justify-center items-center w-36 sm:w-48 mt-12 mb-6 sm:mb-0 text-lg border border-indigo-200 dark:border-ternary-dark py-2.5 sm:py-3 shadow-lg rounded-xl bg-indigo-500 hover:bg-indigo-600 focus:ring-1 focus:ring-indigo-900 text-white duration-500 transform hover:scale-105"
 					aria-label="Download Resume"
 				>
 					<i
@@ -56,6 +57,7 @@ export default {
 				>
 			</div>
 		</div>
+
 
 		<!-- Banner right illustration -->
 		<div class="w-full md:w-2/3 text-right float-right">
